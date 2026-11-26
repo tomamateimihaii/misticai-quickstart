@@ -1,0 +1,44 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "mistic": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "MisticAI",
+      "options": {
+        "baseURL": "https://api.misticai.dev/v1",
+        "apiKey": "{env:MISTIC_API_KEY}"
+      },
+      "models": {
+        "mistic-1-mini": {
+          "name": "Mistic-1 Mini (256K Agentic)",
+          "tool_call": true,
+          "reasoning": true,
+          "temperature": true,
+          "limit": {
+            "context": 262144,
+            "output": 65536
+          }
+        },
+        "mistic-swift": {
+          "name": "Mistic Swift (128K Fast)",
+          "tool_call": true,
+          "reasoning": true,
+          "temperature": true,
+          "limit": {
+            "context": 131072,
+            "output": 8192
+          }
+        },
+        "qwen2.5-coder-7b-instruct": {
+          "name": "Qwen2.5 Coder 7B (128K)",
+          "tool_call": true,
+          "temperature": true,
+          "limit": {
+            "context": 131072,
+            "output": 8192
+          }
+        }
+      }
+    }
+  }
+}
